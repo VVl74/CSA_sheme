@@ -11,10 +11,10 @@
             <mxPoint as="targetPoint" x="1443" y="450" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="DS_MEM" value="DS_MEM" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=18;fontStyle=0;" vertex="1" parent="1">
+        <mxCell id="DS_MEM" value="Data Stack" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=16;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="91" y="246" width="236" height="81" />
         </mxCell>
-        <mxCell id="RS_MEM" value="RS_MEM" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=18;fontStyle=0;" vertex="1" parent="1">
+        <mxCell id="RS_MEM" value="Return Stack" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=16;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="405" y="246" width="105" height="81" />
         </mxCell>
         <mxCell id="signal-sel_s" value="sel_s" style="text;html=0;align=center;verticalAlign=middle;fontColor=#3a4651;fontSize=12;fontStyle=0;" vertex="1" parent="1">
@@ -161,7 +161,7 @@
         <mxCell id="MM_OUT_REG" value="MM_OUT_REG" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=13;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1410" y="245" width="106" height="38" />
         </mxCell>
-        <mxCell id="RD_MUX" value="RD_MUX" style="shape=trapezoid;direction=south;size=0.19;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;" vertex="1" parent="1">
+        <mxCell id="RD_MUX" value="Read Data MUX" style="shape=trapezoid;direction=south;size=0.19;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=12;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1170" y="335" width="107" height="38" />
         </mxCell>
         <mxCell id="mar-dec" edge="1" parent="1" value="" source="MAR" target="decoder" style="edgeStyle=none;rounded=0;html=0;strokeColor=#a05a1d;strokeWidth=1.8;dashed=0;endArrow=block;endSize=5;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0;entryY=0.475;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
@@ -505,7 +505,7 @@
         <mxCell id="rom" value="Microcode Memory" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1325" y="654" width="189" height="49" />
         </mxCell>
-        <mxCell id="MPR" value="MPR" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=16;fontStyle=0;" vertex="1" parent="1">
+        <mxCell id="MPR" value="Microinstruction Register" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=12;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1325" y="757" width="189" height="49" />
         </mxCell>
         <mxCell id="bus-ir" edge="1" parent="1" value="" target="IR" style="edgeStyle=none;rounded=0;html=0;strokeColor=#14634e;strokeWidth=2.7;dashed=0;endArrow=block;endSize=5;entryX=0.481928;entryY=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
