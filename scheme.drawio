@@ -149,7 +149,7 @@
         <mxCell id="MAR" value="MAR" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=15;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="911" y="296" width="88" height="36" />
         </mxCell>
-        <mxCell id="decoder" value="Address Decoder" style="shape=ext;double=1;rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;fontStyle=0;" vertex="1" parent="1">
+        <mxCell id="decoder" value="Address Decoder" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1031" y="146" width="156" height="40" />
         </mxCell>
         <mxCell id="RAM" value="RAM" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=15;fontStyle=0;" vertex="1" parent="1">
@@ -372,10 +372,10 @@
             <mxPoint as="sourcePoint" x="660" y="697" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="EAM" value="EAM" style="shape=ext;double=1;rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;fontStyle=0;" vertex="1" parent="1">
+        <mxCell id="EAM" value="EAM" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="337" y="542" width="63" height="34" />
         </mxCell>
-        <mxCell id="Carry" value="Carry" style="shape=ext;double=1;rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;fontStyle=0;" vertex="1" parent="1">
+        <mxCell id="Carry" value="Carry" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="505" y="542" width="65" height="34" />
         </mxCell>
         <mxCell id="CMUX" value="ALU_C_MUX" style="shape=stencil(jZHBDoIwDIafZndkkOgZ8ebRxGuB6hbGRrYJ+vZuKUHgQDyt39+/XbsxXjgBPbI00dAh42eWpsX1dg9H0EYSDqecWBBnCSG4HmtP2gBWQqWQMs5b0+IoGz+VSC3QSh+zvGS8qKBun9a8dEPcQ3TGqDNDHOdNddNNnyVdyKikXhjnGf+wHtddsz1vvmOtlXE4Uwh+WwTYrvgwFlcslaJ3WrbYuoJEP8TLLw==);fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;" vertex="1" parent="1">
