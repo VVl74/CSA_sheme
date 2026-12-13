@@ -161,7 +161,7 @@
         <mxCell id="MM_OUT_REG" value="MM_OUT_REG" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=13;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1410" y="245" width="106" height="38" />
         </mxCell>
-        <mxCell id="RD_MUX" value="Read Data MUX" style="shape=trapezoid;direction=south;size=0.19;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=12;" vertex="1" parent="1">
+        <mxCell id="RD_MUX" value="Read Data MUX" style="shape=stencil(hZFBD4IwDIV/ze64xahnwJsXExNvpkCVhbmRbYL+e7eUIBCjt36vr03fxkTqamiR8UTDHZnIGOfH7HI4nUMR1J6kVbIhronFlhBci6UnrQMroVBIHeetabCXlR9GpK7RSh+7ImciLaBsbtY8dEXcQnTG6m66eNCT5hLa95rSnoxK6olxvPG/dcdnziHN963rH9ZSGYcjheITIsAy4dVYnLFUip5pumLpChJ9kcjf);fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=12;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1170" y="335" width="107" height="38" />
         </mxCell>
         <mxCell id="mar-dec" edge="1" parent="1" value="" source="MAR" target="decoder" style="edgeStyle=none;rounded=0;html=0;strokeColor=#a05a1d;strokeWidth=1.8;dashed=0;endArrow=block;endSize=5;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0;entryY=0.475;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
@@ -308,10 +308,10 @@
             <mxPoint as="targetPoint" x="1224" y="420" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="ALU_L_MUX" value="ALU_L_MUX" style="shape=trapezoid;direction=south;size=0.19;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;" vertex="1" parent="1">
+        <mxCell id="ALU_L_MUX" value="ALU_L_MUX" style="shape=stencil(jZHBDoMgDEC/hrsDl50X507uaLKbQe0mEcEA0+3vB6lx6sHs1te+QguEJbbhPRAaKd4BYRdC6TnLi6y45Xcf+8KIWXo4ITfIcYTIbQ+Vw9zAjeClBKxYZ3QLo6jd1CJUA0a4UGUpYUnJq/Zp9EvVyD0PZog6PYSZ3tg33fRZ0hVFKdRCnGf8Q43oSo133MNxR62ktjCTD35beNiu+NAGViykxHdaHrG1fAq/iaVf);fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="86" y="648" width="217" height="40" />
         </mxCell>
-        <mxCell id="ALU_R_MUX" value="ALU_R_MUX" style="shape=trapezoid;direction=south;size=0.19;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;" vertex="1" parent="1">
+        <mxCell id="ALU_R_MUX" value="ALU_R_MUX" style="shape=stencil(jZHBDoIwDEC/ZnfYMJ4N4kkvJiTeyIAqC2Mj2wT9e7eUIHIg3vra163dCEttw3sgNFK8A8KOhNLDOS+uxSW/+dgXRszSeI/cICcRIrc9VA5zAzeClxKwYp3RLYyidlOLUA0Y4UKVZYSlJa/ah9FPVSP3PJgh6vQQZnph33TTe0knFKVQC3Ge8Q81oj9qsuHGuw21ktrCTD74buFhveJdG/hhISW+0/KIteVT+E0s+wA=);fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="638" y="648" width="217" height="40" />
         </mxCell>
         <mxCell id="S-operand" edge="1" parent="1" value="" source="DS_MEM" target="ALU_L_MUX" style="edgeStyle=none;rounded=0;html=0;strokeColor=#225eab;strokeWidth=1.8;dashed=0;endArrow=block;endSize=5;exitX=0.110169;exitY=1;exitPerimeter=0;entryX=0.142857;entryY=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
@@ -378,10 +378,10 @@
         <mxCell id="Carry" value="Carry" style="shape=ext;double=1;rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="505" y="542" width="65" height="34" />
         </mxCell>
-        <mxCell id="CMUX" value="ALU_C_MUX" style="shape=trapezoid;direction=south;size=0.19;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;" vertex="1" parent="1">
+        <mxCell id="CMUX" value="ALU_C_MUX" style="shape=stencil(jZHBDoIwDIafZndkkOgZ8ebRxGuB6hbGRrYJ+vZuKUHgQDyt39+/XbsxXjgBPbI00dAh42eWpsX1dg9H0EYSDqecWBBnCSG4HmtP2gBWQqWQMs5b0+IoGz+VSC3QSh+zvGS8qKBun9a8dEPcQ3TGqDNDHOdNddNNnyVdyKikXhjnGf+wHtddsz1vvmOtlXE4Uwh+WwTYrvgwFlcslaJ3WrbYuoJEP8TLLw==);fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="357" y="648" width="195" height="40" />
         </mxCell>
-        <mxCell id="ALU" value="ALU" style="shape=offPageConnector;size=0.37;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=25;" vertex="1" parent="1">
+        <mxCell id="ALU" value="ALU" style="shape=stencil(lZHBDoIwDIafZlcythDD0SCevPoAA6oszI1sE/Tt3VKCQNTEy9Kv/fun7QgvXCt6IIxqcQPCD4Sx/ekc3pAakVmaI7fI2Q5RuB5qj7lBWCkqBVhx3poORtn4qUXqFqz0scpLwotK1N3VmrtukHsRlTG6mSFO88A+in7PJR1RqKReCOcZ/5fyLMnT7/KU5km2apj2/6imv61rZRzMFIL34gG2V7kYCyuWSuFplxZbVUjhn/LyBQ==);fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=25;spacingBottom=14;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="342" y="752" width="219" height="57" />
         </mxCell>
         <mxCell id="EAM-CMUX" edge="1" parent="1" value="" source="EAM" target="CMUX" style="edgeStyle=none;rounded=0;html=0;strokeColor=#556b22;strokeWidth=1.8;dashed=0;endArrow=block;endSize=5;exitX=0.507937;exitY=1;exitPerimeter=0;entryX=0.246154;entryY=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
