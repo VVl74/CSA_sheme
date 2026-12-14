@@ -11,6 +11,9 @@
             <mxPoint as="targetPoint" x="1443" y="450" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="data-bus-2" value="" style="shape=stencil(jZTdDsIgDIWfhvvRwtBb/96jKjqibgvDv7eX2SVOo6Z3PYfTD0IoCuddRa1XUNR08goXCmBBiWbnDnKZ/SubGooJG9VgFCypa/0msXehGGh99LzSpdgc/DVs09AS6srHkPpVXCqcr2lz2MfmXG9Zt9Qn++rUXPoz3bhv2OnOyj7VioPHUI+CGu3v6DtTGyulghFTwYqpCCClIoKYalFMLVFKNailVGO0mDp1UqotnJRqSyOmOiOllv8e4Tu1RPF7dSC+V4fie32N6rdsLl5zlsXnEO6a6Meap3jc/pnIFn8iuHwA);strokeColor=#14634e;strokeWidth=2.7;opacity=45;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="235" y="462" width="1208" height="10" />
+        </mxCell>
         <mxCell id="DS_MEM" value="Data Stack" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=16;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="91" y="246" width="236" height="81" />
         </mxCell>
@@ -599,6 +602,12 @@
         </mxCell>
         <mxCell id="bus-label" value="Data Bus" style="text;html=0;align=right;verticalAlign=middle;fontColor=#3a4651;fontSize=15;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="139" y="419" width="84" height="24" />
+        </mxCell>
+        <mxCell id="data-bus-2-label" value="Data Bus 2" style="text;html=0;verticalAlign=middle;fontColor=#3a4651;align=right;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="131" y="455" width="92" height="24" />
+        </mxCell>
+        <mxCell id="alu-increment-options" value="+4 / +1" style="text;html=0;verticalAlign=middle;fontColor=#3a4651;align=center;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="289" y="835" width="74" height="16" />
         </mxCell>
       </root>
     </mxGraphModel>
