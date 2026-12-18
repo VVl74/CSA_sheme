@@ -381,25 +381,25 @@
         <mxCell id="Carry" value="Carry" style="rounded=0;arcSize=12;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="505" y="542" width="65" height="34" />
         </mxCell>
-        <mxCell id="CMUX" value="ALU_C_MUX" style="shape=stencil(jZHBDoIwDIafZndkkOgZ8ebRxGuB6hbGRrYJ+vZuKUHgQDyt39+/XbsxXjgBPbI00dAh42eWpsX1dg9H0EYSDqecWBBnCSG4HmtP2gBWQqWQMs5b0+IoGz+VSC3QSh+zvGS8qKBun9a8dEPcQ3TGqDNDHOdNddNNnyVdyKikXhjnGf+wHtddsz1vvmOtlXE4Uwh+WwTYrvgwFlcslaJ3WrbYuoJEP8TLLw==);fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="357" y="648" width="195" height="40" />
+        <mxCell id="carry-and" value="AND" style="shape=stencil(dY/NCsMgEIRfRfYBmibmkIIKhZ77DjbZVKmJQc1P374aS8mllx342BlmmFdyQjLKATlc7zcgK4fmDERxqKNIP2EbOCzSafkwCMQHZ1+46i7EFz0qdDqAYL11+HR2HjvBJhmUYINdkGwcYso73UIwo8cdNf9ZWSXYzi6Zyy+OWl9OlFIgW5UTqwOiGdGf21iPUYtcpNfG5NaJHYsW+3rxAQ==);fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="414" y="648" width="80" height="40" />
         </mxCell>
         <mxCell id="ALU" value="ALU" style="shape=stencil(lZHBDoIwDIafZlcythDD0SCevPoAA6oszI1sE/Tt3VKCQNTEy9Kv/fun7QgvXCt6IIxqcQPCD4Sx/ekc3pAakVmaI7fI2Q5RuB5qj7lBWCkqBVhx3poORtn4qUXqFqz0scpLwotK1N3VmrtukHsRlTG6mSFO88A+in7PJR1RqKReCOcZ/5fyLMnT7/KU5km2apj2/6imv61rZRzMFIL34gG2V7kYCyuWSuFplxZbVUjhn/LyBQ==);fillColor=#ffffff;strokeColor=#25313c;fontColor=#17212a;fontSize=25;spacingBottom=14;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="342" y="752" width="219" height="57" />
         </mxCell>
-        <mxCell id="EAM-CMUX" edge="1" parent="1" value="" source="EAM" target="CMUX" style="edgeStyle=none;rounded=0;html=0;strokeColor=#556b22;strokeWidth=1.8;dashed=0;endArrow=block;endSize=5;exitX=0.507937;exitY=1;exitPerimeter=0;entryX=0.246154;entryY=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
+        <mxCell id="EAM-and" edge="1" parent="1" value="" source="EAM" target="carry-and" style="edgeStyle=none;rounded=0;html=0;strokeColor=#556b22;strokeWidth=1.8;dashed=0;endArrow=block;endSize=5;exitX=0.507937;exitY=1;exitPerimeter=0;entryX=0.2;entryY=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="369" y="630" />
-              <mxPoint x="405" y="630" />
+              <mxPoint x="430" y="630" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="Carry-CMUX" edge="1" parent="1" value="" source="Carry" target="CMUX" style="edgeStyle=none;rounded=0;html=0;strokeColor=#963454;strokeWidth=1.8;dashed=0;endArrow=block;endSize=5;exitX=0.338462;exitY=1;exitPerimeter=0;entryX=0.748718;entryY=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
+        <mxCell id="Carry-and" edge="1" parent="1" value="" source="Carry" target="carry-and" style="edgeStyle=none;rounded=0;html=0;strokeColor=#963454;strokeWidth=1.8;dashed=0;endArrow=block;endSize=5;exitX=0.338462;exitY=1;exitPerimeter=0;entryX=0.8;entryY=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="527" y="630" />
-              <mxPoint x="503" y="630" />
+              <mxPoint x="478" y="630" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -431,14 +431,6 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="signal-sel_alc" value="sel_alc" style="text;html=0;align=center;verticalAlign=middle;fontColor=#3a4651;fontSize=12;fontStyle=0;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="420" y="604" width="69" height="17" />
-        </mxCell>
-        <mxCell id="ctrl-sel_alc" edge="1" parent="1" value="" target="CMUX" style="edgeStyle=none;rounded=0;html=0;strokeColor=#565863;strokeWidth=1.5;dashed=1;endArrow=block;endSize=5;entryX=0.497436;entryY=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
-          <mxGeometry as="geometry" relative="1">
-            <mxPoint as="sourcePoint" x="454" y="623" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="signal-alu_op" value="alu_op" style="text;html=0;align=center;verticalAlign=middle;fontColor=#3a4651;fontSize=12;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="289" y="817" width="74" height="17" />
         </mxCell>
@@ -466,7 +458,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="state-in" edge="1" parent="1" value="" source="CMUX" target="ALU" style="edgeStyle=none;rounded=0;html=0;strokeColor=#805098;strokeWidth=1.8;dashed=0;endArrow=block;endSize=5;exitX=0.497436;exitY=1;exitPerimeter=0;entryX=0.511416;entryY=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
+        <mxCell id="state-in" edge="1" parent="1" value="" source="carry-and" target="ALU" style="edgeStyle=none;rounded=0;html=0;strokeColor=#805098;strokeWidth=1.8;dashed=0;endArrow=block;endSize=5;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.511416;entryY=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
         <mxCell id="bus-eam" edge="1" parent="1" value="" target="EAM" style="edgeStyle=none;rounded=0;html=0;strokeColor=#14634e;strokeWidth=2.7;dashed=0;endArrow=block;endSize=5;entryX=0.492063;entryY=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;">
